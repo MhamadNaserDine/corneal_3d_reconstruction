@@ -1,0 +1,27 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+outputs/reports/*.csv
+outputs/figures/*.png
+!outputs/reports/.gitkeep
+!outputs/figures/.gitkeep
+
+# --- added before the first GitHub upload ---
+# Patient images and anything generated from them must never be uploaded
+data/
+validation/
+outputs/
+Claude outputs/
+*.tif
+*.tiff
+*.html
+*.csv
+*.xlsx
+
+# Old copies / backups that are not part of the project
+src/step5_volume_cells_3d-1.py
+src/Check_bitdepth.py
+src/step5_with_size_fit_backup.py
+.gitignore.bak_before_github
